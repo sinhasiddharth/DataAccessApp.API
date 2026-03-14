@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../DataAccessApp.Application/DataAccessApp.Application.csproj" />
+  <Project Path="../Infrastructure/DataAccessApp.Infrastructure.csproj" />
   <Project Path="DataAccessApp.API.csproj" />
 </Solution>
