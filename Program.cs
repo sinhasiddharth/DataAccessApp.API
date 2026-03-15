@@ -41,6 +41,8 @@ builder.Services.AddSwaggerGen();
 
 //Adding scope of new interface Layer
 builder.Services.AddScoped<ITestService, TestService>();
+builder.Services.AddScoped<IConnectionResolver,  ConnectionResolver>();
+builder.Services.AddScoped<IStoredProcedureExecutor, StoredProcedureExecutor>();
 
 var app = builder.Build();
 
